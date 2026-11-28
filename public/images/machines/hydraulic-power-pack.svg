@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#001633"/>
+      <stop offset="55%" stop-color="#002147"/>
+      <stop offset="100%" stop-color="#0d2b55"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#dc2626"/>
+  <g transform="translate(540,130)" stroke="#e2e8f0" stroke-width="3" fill="none"><rect x="60" y="220" width="460" height="190" rx="8" fill="#1e3a5f" stroke="#94a3b8"/><rect x="90" y="110" width="150" height="110" rx="8" fill="#dc2626" stroke="#fecaca"/><rect x="280" y="130" width="120" height="90" rx="6" fill="#334155" stroke="#38bdf8"/><circle cx="460" cy="160" r="34" fill="#0f172a" stroke="#f8fafc"/><line x1="460" y1="160" x2="480" y2="144" stroke="#ef4444" stroke-width="4"/><line x1="240" y1="165" x2="280" y2="165" stroke="#cbd5e1" stroke-width="10"/></g>
+  <g transform="translate(64, 1060)">
+    <rect x="0" y="-42" width="260" height="30" rx="4" fill="#dc2626" fill-opacity="0.92"/>
+    <text x="14" y="-22" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">HYDRAULIC POWER PACK</text>
+    <text x="0" y="22" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">250 Bar Hydraulic Power Unit</text>
+    <text x="0" y="56" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="20">250L Baffled Tank · 15 HP IE3 · CETOP-5</text>
+  </g>
+</svg>

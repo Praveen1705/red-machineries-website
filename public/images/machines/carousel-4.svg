@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#001633"/>
+      <stop offset="55%" stop-color="#002147"/>
+      <stop offset="100%" stop-color="#0d2b55"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1920" height="8" fill="#dc2626"/>
+  <g transform="translate(540,120)" stroke="#e2e8f0" stroke-width="3" fill="none"><rect x="40" y="60" width="500" height="360" rx="10" fill="#0b1f3a" stroke="#64748b"/><rect x="80" y="100" width="210" height="140" rx="6" fill="#0f172a" stroke="#38bdf8"/><polyline points="100,200 135,175 170,180 205,135 240,138 270,136" stroke="#22c55e" stroke-width="4" fill="none"/><circle cx="380" cy="170" r="54" fill="#1e293b" stroke="#dc2626" stroke-width="5"/><line x1="380" y1="170" x2="412" y2="145" stroke="#f8fafc" stroke-width="4"/><rect x="80" y="280" width="420" height="95" rx="6" fill="#1e3a5f" stroke="#94a3b8"/></g>
+  <g transform="translate(64, 940)">
+    <rect x="0" y="-42" width="260" height="30" rx="4" fill="#dc2626" fill-opacity="0.92"/>
+    <text x="14" y="-22" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">TESTING & HYDRAULICS</text>
+    <text x="0" y="22" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Automated Leak Testing & 250 Bar Power Packs</text>
+    <text x="0" y="56" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Zero-Defect Quality Validation & Continuous Duty Units</text>
+  </g>
+</svg>

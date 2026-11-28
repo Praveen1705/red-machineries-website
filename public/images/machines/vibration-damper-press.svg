@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#001633"/>
+      <stop offset="55%" stop-color="#002147"/>
+      <stop offset="100%" stop-color="#0d2b55"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#dc2626"/>
+  <g transform="translate(520,130)" stroke="#e2e8f0" stroke-width="3" fill="none"><rect x="30" y="120" width="540" height="250" rx="12" fill="#0b1f3a" stroke="#64748b"/><rect x="70" y="190" width="140" height="90" rx="6" fill="#dc2626" stroke="#fecaca"/><rect x="390" y="190" width="140" height="90" rx="6" fill="#dc2626" stroke="#fecaca"/><rect x="210" y="220" width="180" height="30" fill="#cbd5e1" stroke="#f8fafc"/><rect x="255" y="165" width="90" height="140" rx="6" fill="#1e3a5f" stroke="#38bdf8"/><circle cx="140" cy="235" r="18" fill="#002147"/><circle cx="460" cy="235" r="18" fill="#002147"/></g>
+  <g transform="translate(64, 1060)">
+    <rect x="0" y="-42" width="260" height="30" rx="4" fill="#dc2626" fill-opacity="0.92"/>
+    <text x="14" y="-22" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">SPECIAL PURPOSE MACHINE</text>
+    <text x="0" y="22" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Vibration Damper End Press</text>
+    <text x="0" y="56" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="20">40 Ton · 12s Cycle · Dual Opposed Cylinders</text>
+  </g>
+</svg>
